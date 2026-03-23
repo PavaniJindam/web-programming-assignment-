@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+
+<courses>
+
+<course>
+<title>Web Development</title>
+<instructor>John Smith</instructor>
+<price>49</price>
+<rating>4</rating>
+</course>
+
+<course>
+<title>Python Programming</title>
+<instructor>Sarah Lee</instructor>
+<price>39</price>
+<rating>5</rating>
+</course>
+
+</courses>
